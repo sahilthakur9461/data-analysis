@@ -4,6 +4,10 @@
 
 Which commercial line contributed most to US premium growth in 2025? Commercial auto liability accounted for **59.6% of the increase** across the three lines studied, even though commercial multi-peril had the largest premium volume.
 
+[Power BI and complete project](Commercial_Insurance.zip) · [Excel dashboard](Commercial_Lines.xlsx) · [SQL queries](market.sql) · [Python pipeline](run.py)
+
+![Excel dashboard comparing US commercial premiums by line from 2021 through 2025](Market.png)
+
 ## Premium growth across 50 states and Washington, D.C.
 
 | Commercial line | 2024 | 2025 | Growth |
@@ -27,6 +31,17 @@ Warehouses and offices together accounted for about 35% of surveyed commercial f
 - **SQL** used window functions to compare annual premiums and rank states by size and dollar growth.
 - **Excel** calculated growth contributions, market mix and four-year compound growth.
 - **Power BI** separated state premiums, national loss ratios and commercial building estimates so filters do not imply relationships between unrelated datasets.
+
+## Explore the project
+
+- **Power BI** — Download and extract [Commercial_Insurance.zip](Commercial_Insurance.zip). Open `powerbi/Commercial.pbip` in Power BI Desktop and select **Home → Refresh**. Keep the report and semantic model folders together. The portable version includes the data. Use the state and line filters on the first two pages.
+- **Excel** — Open [Commercial_Lines.xlsx](Commercial_Lines.xlsx) to compare market growth, state rankings, property benchmarks and the underlying premiums.
+- **Python and SQLite** — From the repository root with Python 3.10 or later, run the commands below. The script validates the inputs and builds the SQLite database and CSV summaries. Running the extracted project also updates the embedded Power BI data.
+
+```bash
+python -m pip install -r requirements.txt
+python run.py
+```
 
 ## Sources
 
